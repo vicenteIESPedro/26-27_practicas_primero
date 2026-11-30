@@ -31,4 +31,4 @@ OJO: Para que funcione la depuración, debemos abrir en Visual Studio la carpeta
 He creado dos ficheros Docker-compose. Uno solo con PHP (docker-compose.yml) y otro con PHP-mysql-phpmyadmin(docker-compose-bd).
 Desde una terminal ejecutar el siguiente comando que activa el contenedor con el docker-compose deseeado.    
 ```docker compose -f docker-compose.yml up```  
-A partir de aquí se activará la depuración en visual basic y procedemos a depurar.   
+A partir de aquí se activará la depuración en visual studio code y procedemos a depurar.   

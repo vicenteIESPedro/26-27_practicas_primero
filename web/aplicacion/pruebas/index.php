@@ -45,6 +45,7 @@ function cuerpo()
     <a href="pruebaficheros.php">prueba de ficheros</a><br>
     <a href="pruebaimagen.php">prueba de imagen</a><br>
     <a href="pruebacookie-sesion.php">prueba de cookies y sesiones</a><br>
+    <a href="prue_bd.php">prueba bd</a><br>
 
 <?php
 }
