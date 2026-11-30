@@ -9,8 +9,8 @@ mysqli_report(MYSQLI_REPORT_OFF);
 
 $usuario=getenv("MYSQL_USER");
 $contrasenia=getenv("MYSQL_PASSWORD");
-$servidor="localhost:3307";
-$basedatos="practicas_primero";//getenv("MYSQL_DATABASE");
+$servidor=getenv("MYSQL_SERVIDOR");
+$basedatos=getenv("MYSQL_DATABASE");
 
 
 $bd = mysqli_connect($servidor, $usuario, $contrasenia,$basedatos);
